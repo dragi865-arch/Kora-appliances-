@@ -1,0 +1,6 @@
+{
+  "name": "Kora Appliances",
+  "description": "Modern Pakistani home appliances e-commerce storefront featuring 12 appliance categories, color variant selection, location-based delivery, automatic 9% tax calculation, customer accounts, and a protected admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
